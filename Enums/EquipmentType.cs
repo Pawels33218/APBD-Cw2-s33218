@@ -2,5 +2,8 @@
 
 public enum EquipmentType
 {
-    
+    Laptop,
+    Mouse,
+    Projector,
+    Camera
 }
