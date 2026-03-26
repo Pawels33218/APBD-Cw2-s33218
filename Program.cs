@@ -1,5 +1,4 @@
 ﻿using APBD_Cw2_s33218.Models;
-using APBD_Cw2_s33218.Services;
 using APBD_Cw2_s33218.Services.Equipments;
 using APBD_Cw2_s33218.Services.Rents;
 using APBD_Cw2_s33218.Services.Users;
@@ -33,18 +32,8 @@ user.AddUser(u5);
 IRentService  rent = new RentService();
 
 
-    Console.WriteLine("Test of limits: try to rent same equipment by two users");
-    rent.AddRent(u3, e6, new DateTime(2025, 01, 01), new DateTime(2025, 02, 01));
-    //rent.AddRent(u5, e1, new DateTime(2025, 01, 01), new DateTime(2025, 02, 01));
+  
 
-    Console.WriteLine("Test of limits: try to rent more than ");
-    rent.AddRent(u5, e2, new DateTime(2025, 01, 20), new DateTime(2025, 02, 01));
-    rent.AddRent(u5, e3, new DateTime(2025, 01, 11), new DateTime(2025, 03, 01));
-    //rent.AddRent(u5, e4, new DateTime(2025, 01, 01), new DateTime(2025, 02, 01));
-    
-    Console.WriteLine("Test of limits: try to return");
-    rent.Return(1, new DateTime(2025, 01, 06));
-    rent.Return(2, new DateTime(2025, 05, 06));
-    //rent.AddRent(u5, e4, new DateTime(2025, 01, 01), new DateTime(2025, 02, 01));
+
     rent.CreateRaport();
 

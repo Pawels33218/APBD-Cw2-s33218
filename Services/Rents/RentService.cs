@@ -32,6 +32,8 @@ public class RentService : IRentService
             throw new RentNotFoundException(rentalId);
 
         rent.Equipment.EquipmentStatus = EquipmentStatus.Available;
+        SetPenalty(rentalId, dateTime);
+        rent.IsEnd = true;
         
     }
 
