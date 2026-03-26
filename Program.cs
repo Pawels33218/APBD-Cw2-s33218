@@ -31,7 +31,16 @@ user.AddUser(u5);
 
 IRentService  rent = new RentService();
 
+rent.AddRent(u1, e1, new DateTime(2020, 01, 01), new DateTime(2020, 01, 15));
+rent.AddRent(u2, e2, new DateTime(2020, 01, 01), new DateTime(2020, 01, 15));
+Console.WriteLine("Test wyporzyczenia sprzetu 2 osobom w tym samy czasie");
+//rent.AddRent(u2, e1, new DateTime(2020, 01, 01), new DateTime(2020, 01, 15));
+Console.WriteLine("Sprawdzenie limitu wyporzyczania ");
+rent.AddRent(u2, e3, new DateTime(2020, 01, 01), new DateTime(2020, 01, 15));
+rent.AddRent(u2, e4, new DateTime(2020, 01, 01), new DateTime(2020, 01, 15));
+//rent.AddRent(u2, e1, new DateTime(2020, 01, 01), new DateTime(2020, 01, 15));
 
+rent.Return(1, new DateTime(2020, 05, 01));
   
 
 
