@@ -69,7 +69,7 @@ public class RentService : IRentService
         foreach (var rental in _rents)
         {
             Console.WriteLine($"id: {rental.Id} | " +
-                              $"user: {rental.User.Id}-{rental.User.FName} {rental.User.LName}-{rental.User.UserType}| " +
+                              $"user: {rental.User.FName} {rental.User.LName}" +
                               $"equipment: {rental.Equipment.Id} - {rental.Equipment.EquipmentType}-{rental.Equipment.Name} | " +
                               $"Status: {rental.Equipment.EquipmentStatus} | " +
                               $"Rent days: {rental.RentDays.ToString()} | " +
